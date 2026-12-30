@@ -1,0 +1,37 @@
+
+print("== E-Commerce Chatbot ==")
+
+while True:
+    query = input("Enter your query: ").lower()
+
+    if "hello" in query:
+        ch = 1
+    elif "product" in query:
+        ch = 2
+    elif "order" in query:
+        ch = 3
+    elif "payment" in query:
+        ch = 4
+    elif "return" in query:
+        ch = 5
+    elif "bye" in query or "exit" in query:
+        ch = 6
+    else:
+        ch = 7
+
+    match ch:
+        case 1:
+            print("Chatbot: Hello! Welcome to our store.")
+        case 2:
+            print("Chatbot: Products: Mobile, Laptop, Clothes.")
+        case 3:
+            print("Chatbot: Select product and confirm your order.")
+        case 4:
+            print("Chatbot: Payment: UPI, Card, Cash on Delivery.")
+        case 5:
+            print("Chatbot: Return product within 7 days.")
+        case 6:
+            print("Chatbot: Thank you! Goodbye.")
+            break
+        case 7:
+            print("Chatbot: Sorry, invalid query.")
