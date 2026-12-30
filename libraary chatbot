@@ -1,0 +1,29 @@
+print("==Library Management System chatbot==")
+while True:
+  query=input("enter your query \n").lower()
+  if "hello" in query or "hi" in query:
+      print("chat bot: hello!\n")
+  elif "time" in query or "timing" in query:
+      print("chat bot: available in the 9:00 am to 5:00 pm \n")
+  elif "book" in query or "check" in query:
+      print("chat bot: if you want to issue book from library \n 1.select the book that you want \n 2.then ask staf for availability \n 3.register your name and book name \n 4.take your book that you issue \n")
+  elif "return " in query or "returning " in query:
+      print("chat bot: if you want to return book to the library \n 1.go to the return and return the table \2.return that book within 15 days \n 3.if you did not return this book within 15 day you will have to pay fine\n")
+  elif "member" in query:
+      print("chat bot: for checking your membership \n")
+      ch=input("do you have library card of current year \n").lower()
+      if "yes" in ch or "y" in ch:
+          print("chat bot: now your membership is active \n")
+      else:
+          print("your membership is not active now \n")
+          
+  elif "fine" in query:
+      print("fine is 5rs per day when the 15 day is completed \n")
+  else:
+      cn=input("do you want to exit").lower()
+      if "exit" in cn or "bye" in cn or"y " in cn:
+          print("chat bot: bye \n")
+          break
+      else:
+          print("chat bot: continue \n")
+          break
